@@ -1,0 +1,4 @@
+Neighborhood,OverallQual,ExterQual,HeatingQC,Foundation,YearBuilt,YearRemodAdd,GrLivArea,1stFlrSF,LotFrontage,MasVnrArea,PoolArea,TotRmsAbvGrd,BedroomAbvGr,FullBath,HalfBath,KitchenAbvGr,KitchenQual,Fireplaces,FireplaceQu,TotalBsmtSF,BsmtQual,BsmtFinType1,BsmtFinSF1,BsmtFullBath,GarageType,GarageYrBlt,GarageFinish,GarageCars,GarageArea
+NAmes,5,TA,TA,CBlock,1961,1961,896,896,80.0,0.0,0,5,2,1,0,1,TA,0,,882.0,TA,Rec,468.0,0.0,Attchd,1961.0,Unf,1.0,730.0
+Gilbert,6,TA,Gd,PConc,1993,1994,1655,763,75.0,0.0,0,7,3,2,1,1,TA,1,TA,763.0,Gd,Unf,0.0,0.0,Attchd,1993.0,Fin,2.0,440.0
+NAmes,7,Gd,Ex,PConc,1999,1999,1337,1337,26.0,0.0,0,5,2,2,0,1,Gd,1,Fa,1405.0,Gd,GLQ,1051.0,1.0,Attchd,1999.0,Fin,2.0,511.0
